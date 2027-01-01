@@ -1,6 +1,6 @@
 # Al-Musbahi
 
-Computer Science student at Leeds Beckett, based in Leeds. I like the kind of software that has to survive contact with reality: live players, robot control loops, radio payloads, other people's production systems.
+Computer Science student based in Leeds. I like the kind of software that has to survive contact with reality: live players, robot control loops, radio payloads, other people's production systems.
 
 Currently building **Leodis: Outbreak**, a 250-player location-based manhunt game for Leeds city centre. Unity client, authoritative game server, 60 server tests and a 300-player load test.
 
