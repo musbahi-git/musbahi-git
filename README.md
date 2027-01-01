@@ -2,13 +2,13 @@
 
 Computer Science student based in Leeds. I like the kind of software that has to survive contact with reality: live players, robot control loops, radio payloads, other people's production systems.
 
-Currently building **Leodis: Outbreak**, a 250-player location-based manhunt game for Leeds city centre. Unity client, authoritative game server, 60 server tests and a 300-player load test.
+Currently building **Leodis: Outbreak**, a 250-player location-based manhunt game for Leeds city centre. Unity client, authoritative game server, 84 server tests and a 300-player load test.
 
 ## Selected work
 
 | Project | What it is |
 | --- | --- |
-| [Leodis: Outbreak](https://github.com/musbahi-git/Leodis-Outbreak) | Location-based manhunt game. Unity client, Node game server, browser play client, GitHub Actions CI |
+| [Leodis: Outbreak](https://github.com/musbahi-git/Leodis-Outbreak) | Location-based manhunt game. Unity client, Node game server, browser play client. [Play the browser build](https://leodis-outbreak.onrender.com/play) |
 | [Fatebinder](https://github.com/musbahi-git/Fatebinder-LeedsAIBox2026) | 3D multiplayer roguelike built in 48 hours. Rust game logic and procedural generation, Three.js front end, socket multiplayer |
 | [MAKAN](https://github.com/musbahi-git/makan) | Digital addressing and search platform for Libya. Rust microservices, PostgreSQL, full Arabic support |
 | [TimberGryphon](https://github.com/musbahi-git/TimberGryphon) | 12lb combat robot with a drum spinner. Mechanical design, CAD, custom PCB |
